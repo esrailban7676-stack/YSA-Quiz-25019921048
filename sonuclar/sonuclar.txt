@@ -1,0 +1,14 @@
+Epoch 1: doğruluk=0.9211, kayıp=0.2705
+Epoch 2: doğruluk=0.9661, kayıp=0.1119
+Epoch 3: doğruluk=0.9765, kayıp=0.0765
+Epoch 4: doğruluk=0.9829, kayıp=0.0563
+Epoch 5: doğruluk=0.9876, kayıp=0.0423
+
+Test doğruluğu: 0.9744
+Test kaybı: 0.0879
+
+Tahmin: 6 | Gerçek: 6
+Tahmin: 2 | Gerçek: 2
+Tahmin: 3 | Gerçek: 3
+Tahmin: 7 | Gerçek: 7
+Tahmin: 2 | Gerçek: 2
