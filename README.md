@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | **Ad Soyad** | Esra İlban |
-| **Öğrenci No** | [ÖĞRENCİ NO] |
+| **Öğrenci No** | 25019921048 |
 
 ## 🎯 Projenin Amacı
 El yazısıyla yazılmış bir rakam görüntüsünün 0-9 arasındaki hangi rakama ait olduğunu tahmin eden bir yapay sinir ağı geliştirmek.
